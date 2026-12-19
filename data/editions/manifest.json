@@ -1,0 +1,22 @@
+{
+  "collection_id": "muwatta-malik",
+  "source": "fawazahmed0/hadith-api",
+  "editions": {
+    "ara-malik": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-malik.min.json",
+      "name": "Arabic (Muwatta Malik)",
+      "language": "ar",
+      "description": "Authenticated Arabic text of Muwatta Malik from fawazahmed0/hadith-api.",
+      "file": "ara-malik.json",
+      "count": 1858
+    },
+    "eng-malik": {
+      "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-malik.min.json",
+      "name": "English (Muwatta Malik)",
+      "language": "en",
+      "description": "Authenticated English translation of Muwatta Malik from fawazahmed0/hadith-api.",
+      "file": "eng-malik.json",
+      "count": 1858
+    }
+  }
+}

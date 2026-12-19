@@ -1,0 +1,15 @@
+{
+  "book_number": 55,
+  "section_id": "55",
+  "title": {
+    "ar": "The Oath of Allegiance",
+    "en": "The Oath of Allegiance",
+    "ms": "The Oath of Allegiance"
+  },
+  "hadith_count": 3,
+  "hadith_numbers": [
+    "1808",
+    "1809",
+    "1810"
+  ]
+}

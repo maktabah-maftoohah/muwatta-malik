@@ -2,6 +2,10 @@
   "collection": "muwatta-malik",
   "title": "Maktabah Maftoohah — Muwatta Malik",
   "title_ar": "موطأ الإمام مالك",
+  "title_ms": "Muwatta Imam Malik",
   "seeded": true,
-  "items": []
+  "total_books": 62,
+  "total_hadiths": 1858,
+  "default_numbering": "malik",
+  "source": "fawazahmed0/hadith-api"
 }

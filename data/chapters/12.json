@@ -1,0 +1,16 @@
+{
+  "book_number": 12,
+  "section_id": "12",
+  "title": {
+    "ar": "The Eclipse Prayer",
+    "en": "The Eclipse Prayer",
+    "ms": "The Eclipse Prayer"
+  },
+  "hadith_count": 4,
+  "hadith_numbers": [
+    "445",
+    "446",
+    "447",
+    "448"
+  ]
+}

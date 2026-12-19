@@ -1,0 +1,622 @@
+[
+  {
+    "book_number": 0,
+    "section_id": "0",
+    "title": {
+      "ar": "Book 0",
+      "en": "Book 0",
+      "ms": "Book 0"
+    },
+    "hadith_count": 0
+  },
+  {
+    "book_number": 1,
+    "section_id": "1",
+    "title": {
+      "ar": "The Times of Prayer",
+      "en": "The Times of Prayer",
+      "ms": "The Times of Prayer"
+    },
+    "hadith_count": 31
+  },
+  {
+    "book_number": 2,
+    "section_id": "2",
+    "title": {
+      "ar": "Purity",
+      "en": "Purity",
+      "ms": "Purity"
+    },
+    "hadith_count": 114
+  },
+  {
+    "book_number": 3,
+    "section_id": "3",
+    "title": {
+      "ar": "Prayer",
+      "en": "Prayer",
+      "ms": "Prayer"
+    },
+    "hadith_count": 75
+  },
+  {
+    "book_number": 4,
+    "section_id": "4",
+    "title": {
+      "ar": "Forgetfulness in Prayer",
+      "en": "Forgetfulness in Prayer",
+      "ms": "Forgetfulness in Prayer"
+    },
+    "hadith_count": 3
+  },
+  {
+    "book_number": 5,
+    "section_id": "5",
+    "title": {
+      "ar": "Jumu'a",
+      "en": "Jumu'a",
+      "ms": "Jumu'a"
+    },
+    "hadith_count": 21
+  },
+  {
+    "book_number": 6,
+    "section_id": "6",
+    "title": {
+      "ar": "Prayer in Ramadan",
+      "en": "Prayer in Ramadan",
+      "ms": "Prayer in Ramadan"
+    },
+    "hadith_count": 8
+  },
+  {
+    "book_number": 7,
+    "section_id": "7",
+    "title": {
+      "ar": "Tahajjud",
+      "en": "Tahajjud",
+      "ms": "Tahajjud"
+    },
+    "hadith_count": 33
+  },
+  {
+    "book_number": 8,
+    "section_id": "8",
+    "title": {
+      "ar": "Prayer in Congregation",
+      "en": "Prayer in Congregation",
+      "ms": "Prayer in Congregation"
+    },
+    "hadith_count": 39
+  },
+  {
+    "book_number": 9,
+    "section_id": "9",
+    "title": {
+      "ar": "Shortening the Prayer",
+      "en": "Shortening the Prayer",
+      "ms": "Shortening the Prayer"
+    },
+    "hadith_count": 102
+  },
+  {
+    "book_number": 10,
+    "section_id": "10",
+    "title": {
+      "ar": "The Two 'Ids",
+      "en": "The Two 'Ids",
+      "ms": "The Two 'Ids"
+    },
+    "hadith_count": 13
+  },
+  {
+    "book_number": 11,
+    "section_id": "11",
+    "title": {
+      "ar": "The Fear Prayer",
+      "en": "The Fear Prayer",
+      "ms": "The Fear Prayer"
+    },
+    "hadith_count": 4
+  },
+  {
+    "book_number": 12,
+    "section_id": "12",
+    "title": {
+      "ar": "The Eclipse Prayer",
+      "en": "The Eclipse Prayer",
+      "ms": "The Eclipse Prayer"
+    },
+    "hadith_count": 4
+  },
+  {
+    "book_number": 13,
+    "section_id": "13",
+    "title": {
+      "ar": "Asking for Rain",
+      "en": "Asking for Rain",
+      "ms": "Asking for Rain"
+    },
+    "hadith_count": 6
+  },
+  {
+    "book_number": 14,
+    "section_id": "14",
+    "title": {
+      "ar": "The Qibla",
+      "en": "The Qibla",
+      "ms": "The Qibla"
+    },
+    "hadith_count": 15
+  },
+  {
+    "book_number": 15,
+    "section_id": "15",
+    "title": {
+      "ar": "The Qur'an",
+      "en": "The Qur'an",
+      "ms": "The Qur'an"
+    },
+    "hadith_count": 48
+  },
+  {
+    "book_number": 16,
+    "section_id": "16",
+    "title": {
+      "ar": "Burials",
+      "en": "Burials",
+      "ms": "Burials"
+    },
+    "hadith_count": 57
+  },
+  {
+    "book_number": 17,
+    "section_id": "17",
+    "title": {
+      "ar": "Zakat",
+      "en": "Zakat",
+      "ms": "Zakat"
+    },
+    "hadith_count": 52
+  },
+  {
+    "book_number": 18,
+    "section_id": "18",
+    "title": {
+      "ar": "Fasting",
+      "en": "Fasting",
+      "ms": "Fasting"
+    },
+    "hadith_count": 58
+  },
+  {
+    "book_number": 19,
+    "section_id": "19",
+    "title": {
+      "ar": "I'tikaf in Ramadan",
+      "en": "I'tikaf in Ramadan",
+      "ms": "I'tikaf in Ramadan"
+    },
+    "hadith_count": 14
+  },
+  {
+    "book_number": 20,
+    "section_id": "20",
+    "title": {
+      "ar": "Hajj",
+      "en": "Hajj",
+      "ms": "Hajj"
+    },
+    "hadith_count": 251
+  },
+  {
+    "book_number": 21,
+    "section_id": "21",
+    "title": {
+      "ar": "Jihad",
+      "en": "Jihad",
+      "ms": "Jihad"
+    },
+    "hadith_count": 49
+  },
+  {
+    "book_number": 22,
+    "section_id": "22",
+    "title": {
+      "ar": "Vows and Oaths",
+      "en": "Vows and Oaths",
+      "ms": "Vows and Oaths"
+    },
+    "hadith_count": 18
+  },
+  {
+    "book_number": 23,
+    "section_id": "23",
+    "title": {
+      "ar": "Sacrificial Animals",
+      "en": "Sacrificial Animals",
+      "ms": "Sacrificial Animals"
+    },
+    "hadith_count": 13
+  },
+  {
+    "book_number": 24,
+    "section_id": "24",
+    "title": {
+      "ar": "Slaughtering Animals",
+      "en": "Slaughtering Animals",
+      "ms": "Slaughtering Animals"
+    },
+    "hadith_count": 10
+  },
+  {
+    "book_number": 25,
+    "section_id": "25",
+    "title": {
+      "ar": "Game",
+      "en": "Game",
+      "ms": "Game"
+    },
+    "hadith_count": 13
+  },
+  {
+    "book_number": 26,
+    "section_id": "26",
+    "title": {
+      "ar": "The 'Aqiqa",
+      "en": "The 'Aqiqa",
+      "ms": "The 'Aqiqa"
+    },
+    "hadith_count": 7
+  },
+  {
+    "book_number": 27,
+    "section_id": "27",
+    "title": {
+      "ar": "Fara'id",
+      "en": "Fara'id",
+      "ms": "Fara'id"
+    },
+    "hadith_count": 16
+  },
+  {
+    "book_number": 28,
+    "section_id": "28",
+    "title": {
+      "ar": "Marriage",
+      "en": "Marriage",
+      "ms": "Marriage"
+    },
+    "hadith_count": 59
+  },
+  {
+    "book_number": 29,
+    "section_id": "29",
+    "title": {
+      "ar": "Divorce",
+      "en": "Divorce",
+      "ms": "Divorce"
+    },
+    "hadith_count": 118
+  },
+  {
+    "book_number": 30,
+    "section_id": "30",
+    "title": {
+      "ar": "Suckling",
+      "en": "Suckling",
+      "ms": "Suckling"
+    },
+    "hadith_count": 18
+  },
+  {
+    "book_number": 31,
+    "section_id": "31",
+    "title": {
+      "ar": "Business Transactions",
+      "en": "Business Transactions",
+      "ms": "Business Transactions"
+    },
+    "hadith_count": 95
+  },
+  {
+    "book_number": 32,
+    "section_id": "32",
+    "title": {
+      "ar": "Qirad",
+      "en": "Qirad",
+      "ms": "Qirad"
+    },
+    "hadith_count": 2
+  },
+  {
+    "book_number": 33,
+    "section_id": "33",
+    "title": {
+      "ar": "Sharecropping",
+      "en": "Sharecropping",
+      "ms": "Sharecropping"
+    },
+    "hadith_count": 1
+  },
+  {
+    "book_number": 34,
+    "section_id": "34",
+    "title": {
+      "ar": "Renting Land",
+      "en": "Renting Land",
+      "ms": "Renting Land"
+    },
+    "hadith_count": 5
+  },
+  {
+    "book_number": 35,
+    "section_id": "35",
+    "title": {
+      "ar": "Pre-emption in Property",
+      "en": "Pre-emption in Property",
+      "ms": "Pre-emption in Property"
+    },
+    "hadith_count": 4
+  },
+  {
+    "book_number": 36,
+    "section_id": "36",
+    "title": {
+      "ar": "Judgements",
+      "en": "Judgements",
+      "ms": "Judgements"
+    },
+    "hadith_count": 56
+  },
+  {
+    "book_number": 37,
+    "section_id": "37",
+    "title": {
+      "ar": "Wills and Testaments",
+      "en": "Wills and Testaments",
+      "ms": "Wills and Testaments"
+    },
+    "hadith_count": 9
+  },
+  {
+    "book_number": 38,
+    "section_id": "38",
+    "title": {
+      "ar": "Setting Free and Wala'",
+      "en": "Setting Free and Wala'",
+      "ms": "Setting Free and Wala'"
+    },
+    "hadith_count": 25
+  },
+  {
+    "book_number": 39,
+    "section_id": "39",
+    "title": {
+      "ar": "The Mukatab",
+      "en": "The Mukatab",
+      "ms": "The Mukatab"
+    },
+    "hadith_count": 7
+  },
+  {
+    "book_number": 40,
+    "section_id": "40",
+    "title": {
+      "ar": "The Mudabbar",
+      "en": "The Mudabbar",
+      "ms": "The Mudabbar"
+    },
+    "hadith_count": 3
+  },
+  {
+    "book_number": 41,
+    "section_id": "41",
+    "title": {
+      "ar": "Hudud",
+      "en": "Hudud",
+      "ms": "Hudud"
+    },
+    "hadith_count": 35
+  },
+  {
+    "book_number": 42,
+    "section_id": "42",
+    "title": {
+      "ar": "Drinks",
+      "en": "Drinks",
+      "ms": "Drinks"
+    },
+    "hadith_count": 15
+  },
+  {
+    "book_number": 43,
+    "section_id": "43",
+    "title": {
+      "ar": "Blood-Money",
+      "en": "Blood-Money",
+      "ms": "Blood-Money"
+    },
+    "hadith_count": 43
+  },
+  {
+    "book_number": 44,
+    "section_id": "44",
+    "title": {
+      "ar": "The Oath of Qasama",
+      "en": "The Oath of Qasama",
+      "ms": "The Oath of Qasama"
+    },
+    "hadith_count": 1
+  },
+  {
+    "book_number": 45,
+    "section_id": "45",
+    "title": {
+      "ar": "Madina",
+      "en": "Madina",
+      "ms": "Madina"
+    },
+    "hadith_count": 25
+  },
+  {
+    "book_number": 46,
+    "section_id": "46",
+    "title": {
+      "ar": "The Decree",
+      "en": "The Decree",
+      "ms": "The Decree"
+    },
+    "hadith_count": 10
+  },
+  {
+    "book_number": 47,
+    "section_id": "47",
+    "title": {
+      "ar": "Good Character",
+      "en": "Good Character",
+      "ms": "Good Character"
+    },
+    "hadith_count": 18
+  },
+  {
+    "book_number": 48,
+    "section_id": "48",
+    "title": {
+      "ar": "Dress",
+      "en": "Dress",
+      "ms": "Dress"
+    },
+    "hadith_count": 20
+  },
+  {
+    "book_number": 49,
+    "section_id": "49",
+    "title": {
+      "ar": "The Description of the Prophet, may Allah Bless Him and Grant Him Peace",
+      "en": "The Description of the Prophet, may Allah Bless Him and Grant Him Peace",
+      "ms": "The Description of the Prophet, may Allah Bless Him and Grant Him Peace"
+    },
+    "hadith_count": 40
+  },
+  {
+    "book_number": 50,
+    "section_id": "50",
+    "title": {
+      "ar": "The Evil Eye",
+      "en": "The Evil Eye",
+      "ms": "The Evil Eye"
+    },
+    "hadith_count": 19
+  },
+  {
+    "book_number": 51,
+    "section_id": "51",
+    "title": {
+      "ar": "Hair",
+      "en": "Hair",
+      "ms": "Hair"
+    },
+    "hadith_count": 17
+  },
+  {
+    "book_number": 52,
+    "section_id": "52",
+    "title": {
+      "ar": "Visions",
+      "en": "Visions",
+      "ms": "Visions"
+    },
+    "hadith_count": 8
+  },
+  {
+    "book_number": 53,
+    "section_id": "53",
+    "title": {
+      "ar": "Greetings",
+      "en": "Greetings",
+      "ms": "Greetings"
+    },
+    "hadith_count": 6
+  },
+  {
+    "book_number": 54,
+    "section_id": "54",
+    "title": {
+      "ar": "General Subjects",
+      "en": "General Subjects",
+      "ms": "General Subjects"
+    },
+    "hadith_count": 45
+  },
+  {
+    "book_number": 55,
+    "section_id": "55",
+    "title": {
+      "ar": "The Oath of Allegiance",
+      "en": "The Oath of Allegiance",
+      "ms": "The Oath of Allegiance"
+    },
+    "hadith_count": 3
+  },
+  {
+    "book_number": 56,
+    "section_id": "56",
+    "title": {
+      "ar": "Speech",
+      "en": "Speech",
+      "ms": "Speech"
+    },
+    "hadith_count": 28
+  },
+  {
+    "book_number": 57,
+    "section_id": "57",
+    "title": {
+      "ar": "Jahannam",
+      "en": "Jahannam",
+      "ms": "Jahannam"
+    },
+    "hadith_count": 2
+  },
+  {
+    "book_number": 58,
+    "section_id": "58",
+    "title": {
+      "ar": "Sadaqa",
+      "en": "Sadaqa",
+      "ms": "Sadaqa"
+    },
+    "hadith_count": 15
+  },
+  {
+    "book_number": 59,
+    "section_id": "59",
+    "title": {
+      "ar": "Knowledge",
+      "en": "Knowledge",
+      "ms": "Knowledge"
+    },
+    "hadith_count": 1
+  },
+  {
+    "book_number": 60,
+    "section_id": "60",
+    "title": {
+      "ar": "The Supplication of the Unjustly Wronged",
+      "en": "The Supplication of the Unjustly Wronged",
+      "ms": "The Supplication of the Unjustly Wronged"
+    },
+    "hadith_count": 1
+  },
+  {
+    "book_number": 61,
+    "section_id": "61",
+    "title": {
+      "ar": "The Names of the Prophet, may Allah Bless Him and Grant Him Peace",
+      "en": "The Names of the Prophet, may Allah Bless Him and Grant Him Peace",
+      "ms": "The Names of the Prophet, may Allah Bless Him and Grant Him Peace"
+    },
+    "hadith_count": 1
+  }
+]
